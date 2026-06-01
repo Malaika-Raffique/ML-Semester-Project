@@ -1,0 +1,14 @@
+age = age of patient
+sex = gender
+cp = chest pain type
+trestbps = resting blood pressure
+chol = cholesterol level
+fbs = fasting blood sugar
+restecg = ECG result
+thalach = maximum heart rate achieved
+exang = exercise induced angina
+oldpeak = ST depression induced by exercise
+slope = slope of peak exercise ST segment
+ca = number of major vessels
+thal = thalassemia
+target = heart disease presence

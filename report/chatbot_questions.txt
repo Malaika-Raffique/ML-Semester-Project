@@ -1,0 +1,14 @@
+Feature: age
+Question: What is your age?
+
+Feature: sex
+Question: What is your gender?
+
+Feature: cp
+Question: What type of chest pain are you experiencing?
+
+Feature: trestbps
+Question: What is your resting blood pressure?
+
+Feature: chol
+Question: What is your cholesterol level?
